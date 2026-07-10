@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Naveed Bakers & Sweets | Premium Cakes, Sweets & Bakery in Town
+    </title>
+    <meta
+      name="description"
+      content="Naveed Bakers & Sweets — premium cakes, traditional mithai, fresh bakery items and fast food. Freshly baked happiness, delivered daily."
+    />
+    <meta
+      name="keywords"
+      content="bakery, cakes, sweets, mithai, pastries, fast food, gift boxes, Naveed Bakers"
+    />
+    <link rel="icon" href="Naveed_Logo1.png" type="image/png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ PRELOADER ============ -->
+    <div id="preloader" aria-hidden="true">
+      <div class="preloader-mark">N<span>&</span>S</div>
+    </div>
+
+    <!-- ============ HEADER ============ -->
+    <header id="header" class="site-header">
+      <div class="topbar">
+        <div class="container topbar-inner">
+          <p class="topbar-msg">
+            Free delivery on orders above Rs. 3,000 • Same-day custom cakes
+            available
+          </p>
+          <div class="topbar-contact">
+            <a href="tel:+923001234567">📞 +92 300 1234567</a>
+            <span class="divider">|</span>
+            <a href="mailto:hello@naveedbakers.com">hello@naveedbakers.com</a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" id="navbar">
+        <a href="#home" class="brand" aria-label="Naveed Bakers & Sweets Home">
+          <img
+            src="Naveed_Logo1.png"
+            alt="Naveed Bakers & Sweets Logo"
+            class="brand-logo"
+            width="400"
+            height="74"
+          />
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-close-item">
+            <button
+              class="nav-close"
+              id="navClose"
+              aria-label="Close navigation menu"
+              type="button"
+            >
+              &times;
+            </button>
+          </li>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#cakes">Cakes</a></li>
+          <li><a href="#sweets">Sweets</a></li>
+          <li><a href="#bakery">Bakery</a></li>
+          <li><a href="#fastfood">Fast Food</a></li>
+          <li><a href="#giftboxes">Gift Boxes</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="searchToggle" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <line
+                x1="21"
+                y1="21"
+                x2="16.65"
+                y2="16.65"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <button class="icon-btn cart-btn" id="cartToggle" aria-label="Cart">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path
+                d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="9" cy="21" r="1.3" fill="currentColor" />
+              <circle cx="18" cy="21" r="1.3" fill="currentColor" />
+            </svg>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <a
+            href="https://wa.me/923001234567"
+            target="_blank"
+            rel="noopener"
+            class="whatsapp-btn"
+            aria-label="Chat on WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.13c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.12.11-1.8-.11-.42-.13-.96-.31-1.65-.6-2.9-1.25-4.8-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.26-.28.58-.35.77-.35h.55c.18 0 .42-.07.65.5.24.58.82 2 .9 2.15.07.14.12.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.29-.12.56.16.28.72 1.2 1.55 1.95 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.63-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.13.07.71-.17 1.39z"
+              />
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Search overlay -->
+      <div class="search-overlay" id="searchOverlay">
+        <div class="search-box container">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search cakes, sweets, bakery items..."
+            autocomplete="off"
+          />
+          <button id="searchClose" aria-label="Close search">&times;</button>
+        </div>
+        <div class="search-results container" id="searchResults"></div>
+      </div>
+
+      <!-- Cart panel -->
+      <aside class="cart-panel" id="cartPanel">
+        <div class="cart-panel-head">
+          <h3>Your Cart</h3>
+          <button id="cartClose" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p class="cart-empty">Your cart is empty. Add something delicious!</p>
+        </div>
+        <div class="cart-footer">
+          <p class="cart-empty-note" id="cartEmptyNote">
+            Add an item to your cart to enable checkout.
+          </p>
+          <div class="cart-total">
+            <span>Total</span><strong id="cartTotal">Rs. 0</strong>
+          </div>
+          <button class="btn btn-gold btn-block" id="checkoutBtn" disabled>
+            Checkout via WhatsApp
+          </button>
+        </div>
+      </aside>
+      <div class="overlay-backdrop" id="overlayBackdrop"></div>
+
+      <!-- Checkout modal -->
+      <div class="checkout-modal-backdrop" id="checkoutModalBackdrop">
+        <div class="checkout-modal">
+          <div class="checkout-modal-head">
+            <h3>Confirm Your Order</h3>
+            <button id="checkoutModalClose" aria-label="Close checkout">
+              &times;
+            </button>
+          </div>
+
+          <div class="checkout-order-list" id="checkoutOrderList"></div>
+          <div class="checkout-subtotal-row">
+            <span>Subtotal</span>
+            <strong id="checkoutSubtotal">Rs. 0</strong>
+          </div>
+
+          <form id="checkoutForm" class="checkout-form" novalidate>
+            <div class="checkout-field">
+              <label for="checkoutName">Full Name</label>
+              <input
+                type="text"
+                id="checkoutName"
+                placeholder="Your full name"
+              />
+              <span class="checkout-error" id="checkoutNameError"></span>
+            </div>
+            <div class="checkout-field">
+              <label for="checkoutPhone">Phone Number</label>
+              <input type="tel" id="checkoutPhone" placeholder="03xx xxxxxxx" />
+              <span class="checkout-error" id="checkoutPhoneError"></span>
+            </div>
+            <div class="checkout-field">
+              <label for="checkoutAddress">Delivery Address</label>
+              <input
+                type="text"
+                id="checkoutAddress"
+                placeholder="House, street, area, city"
+              />
+              <span class="checkout-error" id="checkoutAddressError"></span>
+            </div>
+            <div class="checkout-field">
+              <label for="checkoutNotes">Order Notes (optional)</label>
+              <textarea
+                id="checkoutNotes"
+                rows="3"
+                placeholder="e.g. cake message, delivery time"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block">
+              Confirm & Send via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Video lightbox -->
+      <div class="video-lightbox-backdrop" id="videoLightboxBackdrop">
+        <div class="video-lightbox">
+          <button
+            class="video-lightbox-close"
+            id="videoLightboxClose"
+            aria-label="Close video"
+          >
+            &times;
+          </button>
+          <video
+            id="videoLightboxPlayer"
+            controls
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO SLIDER ============ -->
+      <section class="hero" id="home">
+        <div class="hero-slider" id="heroSlider">
+          <div
+            class="hero-slide active"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=75&quot;);
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container hero-content" data-animate="fade-up">
+              <p class="hero-eyebrow">Baked with love, since day one</p>
+              <h1 class="hero-title">
+                Freshly Baked<br /><span>Happiness</span> Every Day
+              </h1>
+              <p class="hero-sub">
+                Handcrafted cakes, traditional sweets and artisan bakery —
+                delivered fresh to your doorstep.
+              </p>
+              <div class="hero-actions">
+                <a href="#cakes" class="btn btn-gold">Order Now</a>
+                <a href="#gallery" class="btn btn-outline">Explore Menu</a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1586985289906-406988974504?auto=format&fit=crop&w=1600&q=75&quot;);
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container hero-content" data-animate="fade-up">
+              <p class="hero-eyebrow">Signature collection</p>
+              <h1 class="hero-title">
+                Premium Cakes &<br /><span>Traditional Sweets</span>
+              </h1>
+              <p class="hero-sub">
+                From rich chocolate truffle cakes to authentic Kaju Katli —
+                crafted fresh, every single day.
+              </p>
+              <div class="hero-actions">
+                <a href="#sweets" class="btn btn-gold">Order Now</a>
+                <a href="#cakes" class="btn btn-outline">Explore Menu</a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1600&q=75&quot;);
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container hero-content" data-animate="fade-up">
+              <p class="hero-eyebrow">Celebrate every moment</p>
+              <h1 class="hero-title">
+                Custom Cakes for<br /><span>Every Occasion</span>
+              </h1>
+              <p class="hero-sub">
+                Birthdays, weddings, anniversaries — we bring your celebration
+                to life, one layer at a time.
+              </p>
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-gold">Order Now</a>
+                <a href="#gallery" class="btn btn-outline">Explore Menu</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-dots" id="heroDots"></div>
+          <button
+            class="hero-arrow hero-prev"
+            id="heroPrev"
+            aria-label="Previous slide"
+          >
+            &#10094;
+          </button>
+          <button
+            class="hero-arrow hero-next"
+            id="heroNext"
+            aria-label="Next slide"
+          >
+            &#10095;
+          </button>
+        </div>
+      </section>
+
+      <!-- ============ SEARCH SECTION ============ -->
+      <section class="search-section">
+        <div class="container">
+          <div class="search-panel" data-animate="fade-up">
+            <svg viewBox="0 0 24 24" width="22" height="22">
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <line
+                x1="21"
+                y1="21"
+                x2="16.65"
+                y2="16.65"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <input
+              type="text"
+              id="mainSearch"
+              placeholder="Search cakes, sweets, bakery items..."
+            />
+            <button class="btn btn-gold">Search</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ POPULAR CATEGORIES ============ -->
+      <section class="section categories-section">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">What are you craving?</p>
+            <h2>Popular Categories</h2>
+          </div>
+          <div
+            class="categories-grid"
+            id="categoriesGrid"
+            data-animate="fade-up"
+          >
+            <!-- Populated by JS + static fallback below -->
+            <a href="#cakes" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=70"
+                alt="Cakes"
+              /><span>Cakes</span></a
+            >
+            <a href="#sweets" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=70"
+                alt="Sweets"
+              /><span>Sweets</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=70"
+                alt="Pastries"
+              /><span>Pastries</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=400&q=70"
+                alt="Donuts"
+              /><span>Donuts</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1583743089695-4b816a340f82?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y29va2llc3xlbnwwfHwwfHx8MA%3D%3D"
+                alt="Cookies"
+              /><span>Cookies</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=70"
+                alt="Bread"
+              /><span>Bread</span></a
+            >
+            <a href="#fastfood" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=400&q=70"
+                alt="Pizza"
+              /><span>Pizza</span></a
+            >
+            <a href="#fastfood" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=70"
+                alt="Burgers"
+              /><span>Burgers</span></a
+            >
+            <a href="#fastfood" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://plus.unsplash.com/premium_photo-1738802845911-809a01acfa50?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8c2FuZHdpY2h8ZW58MHx8MHx8fDA%3D"
+                alt="Sandwiches"
+              /><span>Sandwiches</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1619684269649-eaad26766c4e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHBhdHRpZXN8ZW58MHx8MHx8fDA%3D"
+                alt="Patties"
+              /><span>Patties</span></a
+            >
+            <a href="#sweets" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1610450949065-1f2841536c88?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2hvY29sYXRlc3xlbnwwfHwwfHx8MA%3D%3D"
+                alt="Chocolates"
+              /><span>Chocolates</span></a
+            >
+            <a href="#giftboxes" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=400&q=70"
+                alt="Gift Boxes"
+              /><span>Gift Boxes</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=400&q=70"
+                alt="Dry Cakes"
+              /><span>Dry Cakes</span></a
+            >
+            <a href="#bakery" class="cat-card"
+              ><img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=400&q=70"
+                alt="Ice Cream"
+              /><span>Ice Cream</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FEATURED PRODUCTS (CAKES) ============ -->
+      <section class="section products-section" id="cakes">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Fresh from the oven</p>
+            <h2>Featured Cakes</h2>
+          </div>
+          <div class="product-grid" id="cakesGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ SPECIAL OFFERS ============ -->
+      <section class="section offers-section">
+        <div class="container">
+          <div class="section-head light" data-animate="fade-up">
+            <p class="eyebrow">Limited time</p>
+            <h2>Special Offers</h2>
+          </div>
+          <div class="offers-grid">
+            <div class="offer-card" data-animate="fade-right">
+              <span class="offer-badge">20% OFF</span>
+              <h3>Birthday Cakes</h3>
+              <p>
+                Get 20% off on all custom birthday cakes this month. Make every
+                celebration sweeter.
+              </p>
+            </div>
+            <div class="offer-card" data-animate="fade-up">
+              <span class="offer-badge">Weekend</span>
+              <h3>Weekend Deals</h3>
+              <p>
+                Special weekend prices on our best-selling sweets and pastries —
+                Friday to Sunday.
+              </p>
+            </div>
+            <div class="offer-card" data-animate="fade-up">
+              <span class="offer-badge">Free</span>
+              <h3>Free Delivery</h3>
+              <p>
+                Enjoy free delivery on every order above Rs. 3,000, anywhere
+                within the city.
+              </p>
+            </div>
+            <div class="offer-card" data-animate="fade-left">
+              <span class="offer-badge">B2G1</span>
+              <h3>Buy 2 Get 1 Free</h3>
+              <p>
+                Buy any 2 boxes of donuts and get 1 absolutely free — valid on
+                dine-in and delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TRADITIONAL SWEETS ============ -->
+      <section class="section sweets-section" id="sweets">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Authentic recipes, timeless taste</p>
+            <h2>Traditional Sweets</h2>
+          </div>
+          <div class="sweets-grid" id="sweetsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ BAKERY ITEMS ============ -->
+      <section class="section bakery-section" id="bakery">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Baked fresh, every morning</p>
+            <h2>Bakery Items</h2>
+          </div>
+          <div class="bakery-grid" id="bakeryGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ FAST FOOD ============ -->
+      <section class="section fastfood-section" id="fastfood">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Quick bites, big flavour</p>
+            <h2>Fast Food</h2>
+          </div>
+          <div class="bakery-grid" id="fastfoodGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ GIFT BOXES (part of categories anchor) ============ -->
+      <section class="section giftbox-section" id="giftboxes">
+        <div class="container">
+          <div class="giftbox-inner" data-animate="fade-up">
+            <div class="giftbox-text">
+              <p class="eyebrow">For the ones you love</p>
+              <h2>Curated Gift Boxes</h2>
+              <p>
+                Beautifully packaged assortments of our finest cakes, mithai and
+                chocolates — perfect for Eid, weddings, corporate gifting, or a
+                simple thank you. Every box is hand-arranged and finished with
+                our signature gold ribbon.
+              </p>
+              <a href="#contact" class="btn btn-gold">Order a Gift Box</a>
+            </div>
+            <div class="giftbox-image">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=75"
+                alt="Curated gift box of sweets and chocolates"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ WHY CHOOSE US ============ -->
+      <section class="section why-section">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Our promise to you</p>
+            <h2>Why Choose Us</h2>
+          </div>
+          <div class="why-grid">
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">🌾</div>
+              <h4>Fresh Ingredients</h4>
+              <p>
+                Only the finest, farm-fresh ingredients go into every recipe.
+              </p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">🧼</div>
+              <h4>100% Hygiene</h4>
+              <p>Spotless kitchens and strict hygiene standards, always.</p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">🕐</div>
+              <h4>Daily Fresh Baking</h4>
+              <p>Nothing sits overnight — everything is baked fresh, daily.</p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">🚴</div>
+              <h4>Fast Delivery</h4>
+              <p>
+                Prompt, careful delivery so your order arrives picture-perfect.
+              </p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">👑</div>
+              <h4>Premium Taste</h4>
+              <p>
+                Recipes refined over years to deliver a truly premium taste.
+              </p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">💰</div>
+              <h4>Affordable Prices</h4>
+              <p>Premium quality that stays kind to your budget.</p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">👨‍🍳</div>
+              <h4>Professional Bakers</h4>
+              <p>
+                A skilled team with years of pastry and confectionery expertise.
+              </p>
+            </div>
+            <div class="why-card" data-animate="fade-up">
+              <div class="why-icon">🎂</div>
+              <h4>Custom Cakes</h4>
+              <p>
+                Bespoke designs for birthdays, weddings and every celebration.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIDEO SECTION ============ -->
+      <section class="section video-section" id="videos">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Behind the counter</p>
+            <h2>Watch Us at Work</h2>
+          </div>
+          <div class="video-grid" id="videoGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ IMAGE GALLERY ============ -->
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">A taste of what we create</p>
+            <h2>Gallery</h2>
+          </div>
+          <div class="gallery-filters" id="galleryFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="cakes">Cakes</button>
+            <button class="filter-btn" data-filter="sweets">Sweets</button>
+            <button class="filter-btn" data-filter="bakery">Bakery</button>
+            <button class="filter-btn" data-filter="fastfood">Fast Food</button>
+            <button class="filter-btn" data-filter="giftboxes">
+              Gift Boxes
+            </button>
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="section testimonial-section">
+        <div class="container">
+          <div class="section-head light" data-animate="fade-up">
+            <p class="eyebrow">Loved by our customers</p>
+            <h2>What They Say</h2>
+          </div>
+          <div class="testimonial-slider" id="testimonialSlider"></div>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section about-section" id="about">
+        <div class="container about-inner">
+          <div class="about-image" data-animate="fade-right">
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=75"
+              alt="Naveed Bakers & Sweets bakery interior"
+            />
+            <div class="about-badge">
+              <strong>25+</strong><span>Years of Trust</span>
+            </div>
+          </div>
+          <div class="about-text" data-animate="fade-left">
+            <p class="eyebrow">Our story</p>
+            <h2>About Naveed Bakers & Sweets</h2>
+            <p>
+              What began as a small neighbourhood bakery has grown into one of
+              the city's most trusted names in cakes, mithai and fresh baked
+              goods. For over two decades, Naveed Bakers & Sweets has stayed
+              true to one simple idea: every recipe should feel handmade, and
+              every customer should feel like family.
+            </p>
+            <p>
+              Our mission is simple — to bring genuine, high-quality taste to
+              every table, whether it's a birthday cake, a box of Eid mithai, or
+              a quick lunchtime patty. We source fresh ingredients daily, hold
+              ourselves to strict quality checks, and put the same care into a
+              Rs. 50 samosa as we do into a three-tier wedding cake.
+            </p>
+            <div class="about-stats">
+              <div><strong>50+</strong><span>Signature Recipes</span></div>
+              <div><strong>10k+</strong><span>Happy Customers</span></div>
+              <div><strong>15</strong><span>City Outlets</span></div>
+            </div>
+            <a href="#contact" class="btn btn-gold">Visit Our Store</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="section faq-section" id="faq">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">Good to know</p>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button class="faq-question">
+                Do you deliver custom-designed cakes?<span>+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Yes, we design custom cakes for birthdays, weddings and
+                  corporate events. Share your theme and flavour preference with
+                  us at least 48 hours in advance for the best results.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                What are your delivery timings?<span>+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  We deliver daily from 10:00 AM to 10:00 PM. Same-day delivery
+                  is available for orders placed before 4:00 PM, subject to
+                  availability.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Is free delivery really available?<span>+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Yes — any order above Rs. 3,000 qualifies for free delivery
+                  within our standard service area. Orders below that carry a
+                  small delivery charge shown at checkout.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Can I customize the sweetness or ingredients in mithai?<span
+                  >+</span
+                >
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Absolutely. Let us know your preference for less sugar,
+                  nut-free, or specific packaging when placing your order via
+                  phone or WhatsApp.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Do you cater bulk orders for events?<span>+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Yes, we regularly cater weddings, office events and religious
+                  gatherings. Contact our team directly for bulk pricing and
+                  menu planning.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                What payment methods do you accept?<span>+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  We accept cash on delivery, major debit/credit cards, and
+                  mobile wallet transfers (EasyPaisa / JazzCash).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="section-head" data-animate="fade-up">
+            <p class="eyebrow">We'd love to hear from you</p>
+            <h2>Get In Touch</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info" data-animate="fade-right">
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <h4>Address</h4>
+                  <p>Shop 12, Main Boulevard, Gulberg III, Lahore, Pakistan</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <h4>Phone</h4>
+                  <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">💬</span>
+                <div>
+                  <h4>WhatsApp</h4>
+                  <p>
+                    <a
+                      href="https://wa.me/923001234567"
+                      target="_blank"
+                      rel="noopener"
+                      >+92 300 1234567</a
+                    >
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <h4>Email</h4>
+                  <p>
+                    <a href="mailto:hello@naveedbakers.com"
+                      >hello@naveedbakers.com</a
+                    >
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <h4>Working Hours</h4>
+                  <p>Every day: 9:00 AM – 11:00 PM</p>
+                </div>
+              </div>
+              <div class="map-placeholder">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70"
+                  alt="Map location placeholder"
+                />
+                <span>📍 View on Google Maps</span>
+              </div>
+            </div>
+
+            <form
+              class="contact-form"
+              id="contactForm"
+              data-animate="fade-left"
+            >
+              <h3>Send Us a Message</h3>
+              <div class="form-row">
+                <input type="text" placeholder="Your Name" required />
+                <input type="tel" placeholder="Phone Number" required />
+              </div>
+              <input type="email" placeholder="Email Address" required />
+              <input type="text" placeholder="Subject" />
+              <textarea rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn btn-gold btn-block">
+                Send Message
+              </button>
+              <p class="form-note" id="formNote"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-col footer-brand">
+          <img
+            src="Naveed_Logo1.png"
+            alt="Naveed Bakers & Sweets Logo"
+            class="footer-logo"
+            width="170"
+            height="60"
+            loading="lazy"
+          />
+          <p>
+            Freshly baked happiness, every day. Premium cakes, traditional
+            sweets and artisan bakery — crafted with care since day one.
+          </p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="TikTok">tt</a>
+            <a href="#" aria-label="YouTube">yt</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Pinterest">p</a>
+            <a
+              href="https://wa.me/923001234567"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+              >wa</a
+            >
+            <a href="#" aria-label="X (Twitter)">x</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#videos">Videos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#cakes">Cakes</a></li>
+            <li><a href="#sweets">Sweets</a></li>
+            <li><a href="#bakery">Bakery Items</a></li>
+            <li><a href="#fastfood">Fast Food</a></li>
+            <li><a href="#giftboxes">Gift Boxes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Support</h4>
+          <ul>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#">Track My Order</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe for exclusive offers and new arrivals.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit" aria-label="Subscribe">➜</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>
+            &copy; <span id="year"></span> Naveed Bakers & Sweets. All Rights
+            Reserved.
+          </p>
+          <p class="footer-credit">
+            Crafted with 🤎 for genuine, everyday celebrations.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/923001234567"
+      target="_blank"
+      rel="noopener"
+      class="whatsapp-float"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+        <path
+          d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.13c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.12.11-1.8-.11-.42-.13-.96-.31-1.65-.6-2.9-1.25-4.8-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.26-.28.58-.35.77-.35h.55c.18 0 .42-.07.65.5.24.58.82 2 .9 2.15.07.14.12.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.29-.12.56.16.28.72 1.2 1.55 1.95 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.63-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.13.07.71-.17 1.39z"
+        />
+      </svg>
+    </a>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+      &#8593;
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
